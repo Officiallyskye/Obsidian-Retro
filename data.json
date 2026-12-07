@@ -1,0 +1,57 @@
+{
+  "player": "01",
+  "haptics": true,
+  "theme": "light",
+  "heroConfig": {
+    "preset": "minimal",
+    "slots": {
+      "upperRight": null,
+      "screenPrimary": {
+        "moduleId": "today-mission",
+        "size": "wide"
+      },
+      "screenCompanion": null,
+      "lowerRail": {
+        "moduleId": "week-selector",
+        "size": "wide"
+      }
+    },
+    "margins": "spacious",
+    "pageMargin": "focused",
+    "hardwareDecor": false,
+    "scanlines": false,
+    "avatarFace": "happy",
+    "avatarTint": "teal",
+    "crtColor": "green",
+    "shellAccent": "terra",
+    "customGreeting": "",
+    "stickerTag": "none"
+  },
+  "subjectFolders": [
+    "01 - BS Nursing"
+  ],
+  "lessonFolders": [
+    "01 - BS Nursing"
+  ],
+  "taskFolders": [
+    "06 - Inbox/TaskForge",
+    "01 - BS Nursing"
+  ],
+  "dailyNotesFolder": "02 - Personal/Daily",
+  "useDataviewFallback": true,
+  "readNotebookNavigatorIcons": true,
+  "readIconizeIcons": true,
+  "replaceNewTab": false,
+  "homeNotePath": "00 - Hub/Home.md",
+  "dockLinks": {
+    "nursing": "00 - Hub/Home.md",
+    "tasks": "00 - Hub/Tasks.md",
+    "movies": "00 - Hub/Movies.md",
+    "games": "00 - Hub/Games.md",
+    "budget": "00 - Hub/Budget.md",
+    "projects": "00 - Hub/Projects.md"
+  },
+  "continueLessonTitle": "Nucleic Acid · Lesson 3",
+  "continueStep": 2,
+  "continueTotal": 5
+}
